@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" width="860" height="600">
+  <defs>
+    <!-- Midpoint chevron arrowhead marker -->
+    <marker id="midArrow" viewBox="0 0 12 12" refX="6" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 2 1.5 L 9.5 6 L 2 10.5" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+    <style>
+      .bg { fill: #ffffff; }
+      .panel-border { fill: #fafafa; stroke: #e5e7eb; stroke-width: 1.5; rx: 12; }
+      .oval { fill: none; stroke: #4a121b; stroke-width: 2.2; }
+      .arrow { fill: none; stroke: #111111; stroke-width: 1.9; stroke-linecap: round; }
+      .num { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 20px; fill: #111111; text-anchor: middle; dominant-baseline: central; }
+      .elem { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 21px; fill: #111111; text-anchor: middle; dominant-baseline: central; }
+      .fn-label { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 24px; fill: #111111; text-anchor: middle; }
+      .fn-sub { font-family: "Helvetica Neue", Arial, sans-serif; font-style: normal; font-size: 15px; }
+      .set-label { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 22px; fill: #111111; text-anchor: middle; }
+      .set-sub { font-family: "Helvetica Neue", Arial, sans-serif; font-style: normal; font-size: 14px; }
+      .fig-num { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 19px; font-weight: 500; fill: #111111; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect class="bg" width="860" height="600" />
+
+  <!-- ==================== DIAGRAM (i): f1 : X1 -> X2 ==================== -->
+  <g transform="translate(20, 20)">
+    <rect class="panel-border" x="0" y="0" width="400" height="270" />
+    <!-- Domain X1 and Codomain X2 ovals -->
+    <ellipse class="oval" cx="65" cy="122" rx="44" ry="88" />
+    <ellipse class="oval" cx="335" cy="122" rx="44" ry="88" />
+
+    <!-- Function name -->
+    <text class="fn-label" x="200" y="40">f<tspan class="fn-sub" dy="5">1</tspan></text>
+
+    <!-- Domain elements -->
+    <text class="num" x="65" y="68">1</text>
+    <text class="num" x="65" y="104">2</text>
+    <text class="num" x="65" y="140">3</text>
+    <text class="num" x="65" y="176">4</text>
+
+    <!-- Codomain elements -->
+    <text class="elem" x="335" y="62">a</text>
+    <text class="elem" x="335" y="86">b</text>
+    <text class="elem" x="335" y="110">c</text>
+    <text class="elem" x="335" y="134">d</text>
+    <text class="elem" x="335" y="158">e</text>
+    <text class="elem" x="335" y="182">f</text>
+
+    <!-- Mapping arrows: 1->a, 2->b, 3->d, 4->c -->
+    <path class="arrow" d="M 80 68 L 200 65 L 320 62" marker-mid="url(#midArrow)" />
+    <path class="arrow" d="M 80 104 L 200 95 L 320 86" marker-mid="url(#midArrow)" />
+    <path class="arrow" d="M 80 140 L 200 137 L 320 134" marker-mid="url(#midArrow)" />
+    <path class="arrow" d="M 80 176 L 200 143 L 320 110" marker-mid="url(#midArrow)" />
+
+    <!-- Bottom labels -->
+    <text class="set-label" x="65" y="238">X<tspan class="set-sub" dy="4">1</tspan></text>
+    <text class="fig-num" x="200" y="242">(i)</text>
+    <text class="set-label" x="335" y="238">X<tspan class="set-sub" dy="4">2</tspan></text>
+  </g>
+
+  <!-- ==================== DIAGRAM (ii): f2 : X1 -> X2 ==================== -->
+  <g transform="translate(440, 20)">
+    <rect class="panel-border" x="0" y="0" width="400" height="270" />
+    <!-- Domain X1 and Codomain X2 ovals -->
+    <ellipse class="oval" cx="65" cy="122" rx="44" ry="88" />
+    <ellipse class="oval" cx="335" cy="122" rx="44" ry="88" />
+
+    <!-- Function name -->
+    <text class="fn-label" x="200" y="40">f<tspan class="fn-sub" dy="5">2</tspan></text>
+
+    <!-- Domain elements -->
+    <text class="num" x="65" y="68">1</text>
+    <text class="num" x="65" y="104">2</text>
+    <text class="num" x="65" y="140">3</text>
+    <text class="num" x="65" y="176">4</text>
+
+    <!-- Codomain elements -->
+    <text class="elem" x="335" y="62">a</text>
+    <text class="elem" x="335" y="86">b</text>
+    <text class="elem" x="335" y="110">c</text>
+    <text class="elem" x="335" y="134">d</text>
+    <text class="elem" x="335" y="158">e</text>
+    <text class="elem" x="335" y="182">f</text>
+
+    <!-- Mapping arrows: 1->b, 2->b, 3->c, 4->d -->
+    <path class="arrow" d="M 80 68 L 200 77 L 320 86" marker-mid="url(#midArrow)" />
+    <path class="arrow" d="M 80 104 L 200 95 L 320 86" marker-mid="url(#midArrow)" />
+    <path class="arrow" d="M 80 140 L 200 125 L 320 110" marker-mid="url(#midArrow)" />
+    <path class="arrow" d="M 80 176 L 200 155 L 320 134" marker-mid="url(#midArrow)" />
+
+    <!-- Bottom labels -->
+    <text class="set-label" x="65" y="238">X<tspan class="set-sub" dy="4">1</tspan></text>
+    <text class="fig-num" x="200" y="242">(ii)</text>
+    <text class="set-label" x="335" y="238">X<tspan class="set-sub" dy="4">2</tspan></text>
+  </g>
+
+  <!-- ==================== DIAGRAM (iii): f3 : X1 -> X3 ==================== -->
+  <g transform="translate(20, 310)">
+    <rect class="panel-border" x="0" y="0" width="400" height="270" />
+    <!-- Domain X1 and Codomain X3 ovals -->
+    <ellipse class="oval" cx="65" cy="122" rx="44" ry="88" />
+    <ellipse class="oval" cx="335" cy="122" rx="44" ry="88" />
+
+    <!-- Function name -->
+    <text class="fn-label" x="200" y="40">f<tspan class="fn-sub" dy="5">3</tspan></text>
+
+    <!-- Domain elements -->
+    <text class="num" x="65" y="68">1</text>
+    <text class="num" x="65" y="104">2</text>
+    <text class="num" x="65" y="140">3</text>
+    <text class="num" x="65" y="176">4</text>
+
+    <!-- Codomain elements -->
+    <text class="elem" x="335" y="82">a</text>
+    <text class="elem" x="335" y="122">b</text>
+    <text class="elem" x="335" y="162">c</text>
+
+    <!-- Mapping arrows: 1->a, 2->a, 3->b, 4->c -->
+    <path class="arrow" d="M 80 68 L 200 75 L 320 82" marker-mid="url(#midArrow)" />
+    <path class="arrow" d="M 80 104 L 200 93 L 320 82" marker-mid="url(#midArrow)" />
+    <path class="arrow" d="M 80 140 L 200 131 L 320 122" marker-mid="url(#midArrow)" />
+    <path class="arrow" d="M 80 176 L 200 169 L 320 162" marker-mid="url(#midArrow)" />
+
+    <!-- Bottom labels -->
+    <text class="set-label" x="65" y="238">X<tspan class="set-sub" dy="4">1</tspan></text>
+    <text class="fig-num" x="200" y="242">(iii)</text>
+    <text class="set-label" x="335" y="238">X<tspan class="set-sub" dy="4">3</tspan></text>
+  </g>
+
+  <!-- ==================== DIAGRAM (iv): f4 : X1 -> X4 ==================== -->
+  <g transform="translate(440, 310)">
+    <rect class="panel-border" x="0" y="0" width="400" height="270" />
+    <!-- Domain X1 and Codomain X4 ovals -->
+    <ellipse class="oval" cx="65" cy="122" rx="44" ry="88" />
+    <ellipse class="oval" cx="335" cy="122" rx="44" ry="88" />
+
+    <!-- Function name -->
+    <text class="fn-label" x="200" y="40">f<tspan class="fn-sub" dy="5">4</tspan></text>
+
+    <!-- Domain elements -->
+    <text class="num" x="65" y="68">1</text>
+    <text class="num" x="65" y="104">2</text>
+    <text class="num" x="65" y="140">3</text>
+    <text class="num" x="65" y="176">4</text>
+
+    <!-- Codomain elements -->
+    <text class="elem" x="335" y="68">a</text>
+    <text class="elem" x="335" y="104">b</text>
+    <text class="elem" x="335" y="140">c</text>
+    <text class="elem" x="335" y="176">d</text>
+
+    <!-- Mapping arrows: 1->b, 2->c, 3->a, 4->d -->
+    <path class="arrow" d="M 80 68 L 200 86 L 320 104" marker-mid="url(#midArrow)" />
+    <path class="arrow" d="M 80 104 L 200 122 L 320 140" marker-mid="url(#midArrow)" />
+    <path class="arrow" d="M 80 140 L 200 104 L 320 68" marker-mid="url(#midArrow)" />
+    <path class="arrow" d="M 80 176 L 200 176 L 320 176" marker-mid="url(#midArrow)" />
+
+    <!-- Bottom labels -->
+    <text class="set-label" x="65" y="238">X<tspan class="set-sub" dy="4">1</tspan></text>
+    <text class="fig-num" x="200" y="242">(iv)</text>
+    <text class="set-label" x="335" y="238">X<tspan class="set-sub" dy="4">4</tspan></text>
+  </g>
+</svg>
