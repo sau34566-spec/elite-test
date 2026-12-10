@@ -36,13 +36,13 @@
     "question": "Let $[t]$ denote the greatest integer less than or equal to $t$. Then the value of the integral $\\int_{-3}^{101} ([\\sin(\\pi x)] + e^{[\\cos(2\\pi x)]})\\,dx$ is equal to:",
     "diagram": null,
     "options": {
-      "a": "$\\frac{52(1 - e)}{e}$",
+      "a": "$\\frac{52(2-e)}{e}$",
       "b": "$\\frac{52}{e}$",
       "c": "$\\frac{52(2 + e)}{e}$",
       "d": "$\\frac{104}{e}$"
     },
-    "correct_answer": "b",
-    "explanation": "Period $2$ hone ke kaaran integral $52 \\int_0^2 ([\\sin(\\pi x)] + e^{[\\cos(2\\pi x)]})\\,dx$ ban jaata hai, jiska maan $52/e$ aata hai."
+    "correct_answer": "a",
+    "explanation": "Ek period $[0,2]$ mein $[\\sin(\\pi x)]$ ka integral $-1$ aur $e^{[\\cos(2\\pi x)]}$ ka integral $2/e$ hai. $104=52\\times2$ length par total integral $52(-1+2/e)=\\frac{52(2-e)}{e}$ hai."
   },
   {
     "question_number": 4,
@@ -158,11 +158,11 @@
     "options": {
       "a": "$\\sin x \\cdot e^{\\sin 2x}$",
       "b": "$\\cos x \\cdot e^{\\sin 2x}$",
-      "c": "$-2\\cos x \\cdot e^{\\sin 2x}$",
+      "c": "$-\\frac{2\\cos 2x}{\\sin x}\\,e^{\\sin 2x}$",
       "d": "$-2\\sin^2 x \\cos x \\cdot e^{\\sin 2x}$"
     },
     "correct_answer": "c",
-    "explanation": "Answer key ke anusaar sahi vikalp (c) $-2\\cos x \\cdot e^{\\sin 2x}$ hai."
+    "explanation": "Chain rule se $\\frac{d}{d(\\cos x)}e^{\\sin 2x}=\\frac{\\frac{d}{dx}e^{\\sin 2x}}{\\frac{d}{dx}(\\cos x)}=\\frac{2\\cos 2x\\,e^{\\sin 2x}}{-\\sin x}=-\\frac{2\\cos 2x}{\\sin x}e^{\\sin 2x}$."
   },
   {
     "question_number": 12,
@@ -363,7 +363,7 @@
     "question_number": 25,
     "chapter": "Applications of Integrals",
     "source": "JEE Main 2023 | 01 Feb 2023 | Shift 2",
-    "question": "The area of the region given by $\\{(x, y) : xy \\le 8,\\ 1 \\le y \\le x^2\\}$ is:",
+    "question": "The area of the region given by $\\{(x, y) : x \\ge 1,\\ xy \\le 8,\\ 1 \\le y \\le x^2\\}$ is:",
     "diagram": null,
     "options": {
       "a": "$16\\log_e 2 - \\frac{14}{3}$",
@@ -372,7 +372,7 @@
       "d": "$16\\log_e 2 + \\frac{7}{3}$"
     },
     "correct_answer": "a",
-    "explanation": "Curves $x=1$ se $x=2$ ($y=x^2$) aur $x=2$ se $x=8$ ($y=8/x$) ke beech area integrate karne par $16\\log_e 2 - \\frac{14}{3}$ aata hai."
+    "explanation": "Shart $x\\ge1$ ke saath upper boundary $1\\le x\\le2$ par $y=x^2$ aur $2\\le x\\le8$ par $y=8/x$ hai. Area $=\\int_1^2(x^2-1)\\,dx+\\int_2^8(8/x-1)\\,dx=16\\log_e2-14/3$."
   },
   {
     "question_number": 26,
@@ -381,13 +381,13 @@
     "question": "If $y = \\sin^{-1}(3x - 4x^3)$, then $\\frac{dy}{dx} =$",
     "diagram": null,
     "options": {
-      "a": "$\\frac{3}{\\sqrt{1 - x^2}}$",
+      "a": "$\\frac{3-12x^2}{\\sqrt{1-(3x-4x^3)^2}}$",
       "b": "$\\frac{4}{\\sqrt{1 - x^2}}$",
       "c": "$\\frac{3}{\\sqrt{1 + x^2}}$",
       "d": "$-\\frac{3}{\\sqrt{1 + x^2}}$"
     },
     "correct_answer": "a",
-    "explanation": "$y = 3\\sin^{-1} x$, isliye $\\frac{dy}{dx} = \\frac{3}{\\sqrt{1 - x^2}}$."
+    "explanation": "Chain rule se $\\frac{dy}{dx}=\\frac{3-12x^2}{\\sqrt{1-(3x-4x^3)^2}}$ (jahan derivative defined ho)."
   },
   {
     "question_number": 27,
