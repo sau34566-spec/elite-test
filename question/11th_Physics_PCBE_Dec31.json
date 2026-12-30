@@ -217,7 +217,7 @@
         },
         {
           "id": 20,
-          "question": "The percentage error in measurement of mass and speed are 2% and 3% respectively. The maximum percentage error in kinetic energy will be:",
+          "question": "The percentage errors in measuring mass and speed are 2% and 3%, respectively. What is the maximum percentage error in kinetic energy?",
           "options": {
             "A": "5%",
             "B": "8%",
@@ -266,7 +266,7 @@
         },
         {
           "id": 24,
-          "question": "For a particle moving along a straight line, which of the following is always true regarding the ratio of displacement to distance?",
+          "question": "For a particle moving in a straight line, which statement about the ratio of displacement to distance is always true?",
           "options": {
             "A": "Always greater than 1",
             "B": "Always equal to 1",
@@ -310,7 +310,7 @@
         },
         {
           "id": 28,
-          "question": "A car covers the first half of a total distance with speed $v_{1}$ and the second half with speed $v_{2}$. The average speed of the car is:",
+          "question": "A car travels half the total distance at speed $v_{1}$ and the other half at speed $v_{2}$. What is its average speed?",
           "options": {
             "A": "$(v_{1}+v_{2})/2$",
             "B": "$2v_{1}v_{2}/(v_{1}+v_{2})$",
@@ -431,7 +431,7 @@
         },
         {
           "id": 39,
-          "question": "Two objects are moving in the same direction with velocities $v_{A}$ and $v_{B}$. The relative velocity of A with respect to B is:",
+          "question": "Two objects move in the same direction with velocities $v_{A}$ and $v_{B}$. What is the velocity of A relative to B?",
           "options": {
             "A": "$v_{A}+v_{B}$",
             "B": "$v_{A}-v_{B}$",
