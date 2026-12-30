@@ -1,0 +1,457 @@
+{
+  "title": "LLTC PANDWA - Physics - 40 Multiple Choice Questions (PYQ Pattern)",
+  "topics": "1. Units and Measurements & 2. Motion in a Straight Line",
+  "total_questions": 40,
+  "sections": [
+    {
+      "section_name": "Chapter 1: Units and Measurements (Q.1 - Q.20)",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Light year is a unit of:",
+          "options": {
+            "A": "Time",
+            "B": "Distance",
+            "C": "Speed",
+            "D": "Intensity of light"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 2,
+          "question": "Which of the following is a fundamental quantity in the SI system?",
+          "options": {
+            "A": "Force",
+            "B": "Velocity",
+            "C": "Electric current",
+            "D": "Work"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 3,
+          "question": "The dimensional formula of force is:",
+          "options": {
+            "A": "$[MLT^{-2}]$",
+            "B": "$[ML^{2}T^{-2}]$",
+            "C": "$[ML^{-1}T^{-2}]$",
+            "D": "$[MLT^{-1}]$"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 4,
+          "question": "The dimensional formula of Planck's constant (h) is:",
+          "options": {
+            "A": "$[ML^{2}T^{-1}]$",
+            "B": "$[ML^{2}T^{-2}]$",
+            "C": "$[MLT^{-1}]$",
+            "D": "$[M^{0}L^{2}T^{-1}]$"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 5,
+          "question": "Which pair of physical quantities has the same dimensional formula?",
+          "options": {
+            "A": "Force and Power",
+            "B": "Work and Torque",
+            "C": "Momentum and Force",
+            "D": "Pressure and Energy"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 6,
+          "question": "The number of significant figures in 0.005040 is:",
+          "options": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "6"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 7,
+          "question": "Parsec is the unit of:",
+          "options": {
+            "A": "Time",
+            "B": "Distance",
+            "C": "Frequency",
+            "D": "Angular momentum"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 8,
+          "question": "The SI unit of luminous intensity is:",
+          "options": {
+            "A": "Lumen",
+            "B": "Lux",
+            "C": "Candela",
+            "D": "Watt"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 9,
+          "question": "The dimensional formula of Universal Gravitational Constant (G) is:",
+          "options": {
+            "A": "$[M^{-1}L^{3}T^{-2}]$",
+            "B": "$[ML^{3}T^{-2}]$",
+            "C": "$[M^{-1}L^{2}T^{-2}]$",
+            "D": "$[ML^{2}T^{-1}]$"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 10,
+          "question": "Which of the following is a dimensionless quantity?",
+          "options": {
+            "A": "Stress",
+            "B": "Strain",
+            "C": "Pressure",
+            "D": "Velocity"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 11,
+          "question": "1 Newton is equal to how many dynes?",
+          "options": {
+            "A": "$10^{3}$ dyne",
+            "B": "$10^{5}$ dyne",
+            "C": "$10^{7}$ dyne",
+            "D": "$10^{-5}$ dyne"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 12,
+          "question": "The dimensional formula of linear momentum is:",
+          "options": {
+            "A": "$[MLT^{-2}]$",
+            "B": "$[MLT^{-1}]$",
+            "C": "$[ML^{2}T^{-1}]$",
+            "D": "$[M^{0}LT^{-1}]$"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 13,
+          "question": "1 Joule is equal to:",
+          "options": {
+            "A": "$10^{5}$ erg",
+            "B": "$10^{7}$ erg",
+            "C": "$10^{-7}$ erg",
+            "D": "$10^{3}$ erg"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 14,
+          "question": "The dimensional formula of pressure is:",
+          "options": {
+            "A": "$[MLT^{-2}]$",
+            "B": "$[ML^{-1}T^{-2}]$",
+            "C": "$[ML^{-2}T^{-2}]$",
+            "D": "$[ML^{2}T^{-2}]$"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 15,
+          "question": "The dimensional formula of surface tension is:",
+          "options": {
+            "A": "$[ML^{0}T^{-2}]$",
+            "B": "$[MLT^{-2}]$",
+            "C": "$[ML^{-1}T^{-2}]$",
+            "D": "$[ML^{2}T^{-2}]$"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 16,
+          "question": "Which of the following is the SI unit of plane angle?",
+          "options": {
+            "A": "Degree",
+            "B": "Steradian",
+            "C": "Radian",
+            "D": "Candela"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 17,
+          "question": "If $x = a + bt + ct^{2}$, where x is in metres and t in seconds, the unit of b is:",
+          "options": {
+            "A": "$m/s^{2}$",
+            "B": "$m/s$",
+            "C": "m",
+            "D": "m s"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 18,
+          "question": "The unit of impulse is the same as the unit of:",
+          "options": {
+            "A": "Force",
+            "B": "Energy",
+            "C": "Linear momentum",
+            "D": "Power"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 19,
+          "question": "The dimensional formula of power is:",
+          "options": {
+            "A": "$[ML^{2}T^{-3}]$",
+            "B": "$[ML^{2}T^{-2}]$",
+            "C": "$[MLT^{-3}]$",
+            "D": "$[MLT^{-2}]$"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 20,
+          "question": "The percentage error in measurement of mass and speed are 2% and 3% respectively. The maximum percentage error in kinetic energy will be:",
+          "options": {
+            "A": "5%",
+            "B": "8%",
+            "C": "1%",
+            "D": "6%"
+          },
+          "correct_answer": "B"
+        }
+      ]
+    },
+    {
+      "section_name": "Chapter 2: Motion in a Straight Line (Q.21 - Q.40)",
+      "questions": [
+        {
+          "id": 21,
+          "question": "The slope of a velocity-time graph gives:",
+          "options": {
+            "A": "Distance",
+            "B": "Displacement",
+            "C": "Acceleration",
+            "D": "Speed"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 22,
+          "question": "The area under a velocity-time graph represents:",
+          "options": {
+            "A": "Acceleration",
+            "B": "Displacement",
+            "C": "Force",
+            "D": "Momentum"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 23,
+          "question": "The slope of a position-time $(x-t)$ graph gives:",
+          "options": {
+            "A": "Velocity",
+            "B": "Acceleration",
+            "C": "Force",
+            "D": "Impulse"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 24,
+          "question": "For a particle moving along a straight line, which of the following is always true regarding the ratio of displacement to distance?",
+          "options": {
+            "A": "Always greater than 1",
+            "B": "Always equal to 1",
+            "C": "Always less than or equal to 1",
+            "D": "Always less than 1"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 25,
+          "question": "A body is thrown vertically upwards with velocity u. The maximum height attained by it is:",
+          "options": {
+            "A": "$u^{2}/g$",
+            "B": "$u^{2}/2g$",
+            "C": "$2u/g$",
+            "D": "$u/2g$"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 26,
+          "question": "A ball is thrown vertically upward. At the highest point, its velocity and acceleration are respectively:",
+          "options": {
+            "A": "0 and 0",
+            "B": "0 and $9.8\\text{ m/s}^{2}$ downward",
+            "C": "Maximum and 0",
+            "D": "$9.8\\text{ m/s}$ and $9.8\\text{ m/s}^{2}$ upward"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 27,
+          "question": "A particle moves along a semicircular path of radius R. The ratio of distance to displacement is:",
+          "options": {
+            "A": "$\\pi/2$",
+            "B": "$\\pi$",
+            "C": "$2\\pi$",
+            "D": "$2/\\pi$"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 28,
+          "question": "A car covers the first half of a total distance with speed $v_{1}$ and the second half with speed $v_{2}$. The average speed of the car is:",
+          "options": {
+            "A": "$(v_{1}+v_{2})/2$",
+            "B": "$2v_{1}v_{2}/(v_{1}+v_{2})$",
+            "C": "$\\sqrt{v_{1}v_{2}}$",
+            "D": "$v_{1}v_{2}/(v_{1}+v_{2})$"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 29,
+          "question": "If the position of a particle is given by $x = 3t^{2} + 2t + 5$, then its velocity at $t = 2$ s is:",
+          "options": {
+            "A": "$12\\text{ m/s}$",
+            "B": "$14\\text{ m/s}$",
+            "C": "$19\\text{ m/s}$",
+            "D": "$10\\text{ m/s}$"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 30,
+          "question": "The SI unit of acceleration is:",
+          "options": {
+            "A": "$m/s$",
+            "B": "$m/s^{2}$",
+            "C": "m-s",
+            "D": "$m\\cdot s^{2}$"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 31,
+          "question": "Which of the following is a vector quantity?",
+          "options": {
+            "A": "Distance",
+            "B": "Speed",
+            "C": "Displacement",
+            "D": "Time"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 32,
+          "question": "The odometer of a vehicle measures:",
+          "options": {
+            "A": "Speed",
+            "B": "Velocity",
+            "C": "Distance",
+            "D": "Acceleration"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 33,
+          "question": "The speedometer of a car measures:",
+          "options": {
+            "A": "Average speed",
+            "B": "Instantaneous speed",
+            "C": "Average velocity",
+            "D": "Distance covered"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 34,
+          "question": "For a body moving with uniform velocity, the acceleration is:",
+          "options": {
+            "A": "Positive constant",
+            "B": "Negative constant",
+            "C": "Zero",
+            "D": "Infinite"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 35,
+          "question": "The distance travelled by a freely falling body from rest in 2 seconds ($g = 10\\text{ m/s}^{2}$) is:",
+          "options": {
+            "A": "10 m",
+            "B": "20 m",
+            "C": "40 m",
+            "D": "5 m"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 36,
+          "question": "If a body starts from rest and moves with uniform acceleration a, the displacement in time t is given by:",
+          "options": {
+            "A": "$s = at$",
+            "B": "$s = \\frac{1}{2}at^{2}$",
+            "C": "$s = at^{2}$",
+            "D": "$s = 2at^{2}$"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 37,
+          "question": "A velocity-time graph parallel to the time axis represents:",
+          "options": {
+            "A": "Uniform acceleration",
+            "B": "Uniform motion (constant velocity)",
+            "C": "Body at rest",
+            "D": "Non-uniform motion"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 38,
+          "question": "The stopping distance of a vehicle moving with speed u under uniform retardation a is:",
+          "options": {
+            "A": "$u^{2}/2a$",
+            "B": "$u^{2}/a$",
+            "C": "$u/2a$",
+            "D": "$2u^{2}/a$"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 39,
+          "question": "Two objects are moving in the same direction with velocities $v_{A}$ and $v_{B}$. The relative velocity of A with respect to B is:",
+          "options": {
+            "A": "$v_{A}+v_{B}$",
+            "B": "$v_{A}-v_{B}$",
+            "C": "$v_{B}-v_{A}$",
+            "D": "$v_{A}\\times v_{B}$"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 40,
+          "question": "A ball is dropped from a height of 20 m. Taking $g = 10\\text{ m/s}^{2}$, the velocity with which it hits the ground is:",
+          "options": {
+            "A": "$10\\text{ m/s}$",
+            "B": "$20\\text{ m/s}$",
+            "C": "$40\\text{ m/s}$",
+            "D": "$15\\text{ m/s}$"
+          },
+          "correct_answer": "B"
+        }
+      ]
+    }
+  ]
+}
