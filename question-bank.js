@@ -720,6 +720,26 @@
         return data.questions;
       }
 
+      // Support section-based question banks used by Class 11 files.
+      if (
+        Array.isArray(data.sections)
+      ) {
+        const sectionQuestions = data.sections.flatMap(section => {
+          if (!Array.isArray(section?.questions)) {
+            return [];
+          }
+
+          return section.questions.map(question => ({
+            ...question,
+            sectionName: question.sectionName ?? section.section_name ?? section.title ?? ""
+          }));
+        });
+
+        if (sectionQuestions.length) {
+          return sectionQuestions;
+        }
+      }
+
       if (
         Array.isArray(data.items)
       ) {
